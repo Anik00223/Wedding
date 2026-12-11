@@ -1,0 +1,7 @@
+node_modules
+dist
+artifacts/*.mp4
+artifacts/*.zip
+artifacts/.reel-frames
+artifacts/reel-stills
+.DS_Store
